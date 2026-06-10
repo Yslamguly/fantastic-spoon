@@ -17,7 +17,7 @@ import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/v1/api/sensors")
+@RequestMapping("/api/v1/sensors")
 @RequiredArgsConstructor
 public class SensorController {
     private final SensorService sensorService;
