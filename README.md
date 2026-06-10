@@ -2,7 +2,7 @@
 
 A small REST service that registers weather sensors, ingests metric readings
 (temperature, humidity, wind speed) and answers averaging queries over a time
-window. Built as a proof of concept for the coding challenge.
+window.
 
 ## Tech stack
 
