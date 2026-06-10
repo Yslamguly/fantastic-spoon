@@ -19,6 +19,11 @@ public class GlobalExceptionHandler {
         return buildErrorMessage(HttpStatus.CONFLICT, ex.getMessage());
     }
 
+    @ExceptionHandler(BadRequestException.class)
+    public ResponseEntity<ErrorResponse> handleBadRequest(BadRequestException ex){
+        return buildErrorMessage(HttpStatus.BAD_REQUEST, ex.getMessage());
+    }
+
     private ResponseEntity<ErrorResponse> buildErrorMessage(HttpStatus status, String message){
         return ResponseEntity.status(status)
                              .body(new ErrorResponse(status.value(), message, Instant.now()));
